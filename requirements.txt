@@ -1,0 +1,17 @@
+# Core engine
+pandas>=2.0
+numpy>=1.24
+openpyxl>=3.1            # Excel reading
+SQLAlchemy>=2.0
+
+# API
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9  # file uploads
+
+# AI
+anthropic>=0.40
+
+# Database drivers — install what your projects use:
+# psycopg2-binary>=2.9   # PostgreSQL
+# PyMySQL>=1.1           # MySQL
